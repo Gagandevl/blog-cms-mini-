@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Blog CMS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Mini Blog CMS</h1>
+
+  <div class="post-form">
+    <input type="text" id="titleInput" placeholder="Post Title">
+    <textarea id="contentInput" placeholder="Post Content"></textarea>
+    <button onclick="addPost()">Add Post</button>
+  </div>
+
+  <div id="postsContainer">
+    <!-- Blog posts will appear here -->
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
